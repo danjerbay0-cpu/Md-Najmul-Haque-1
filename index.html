@@ -1102,7 +1102,7 @@
                              `📞 ফোন: ${phoneNumber}\n\n` +
                              `📊 দেখা বিজ্ঞাপন: ${watchedAdsCount}\n` +
                              `👥 আমন্ত্রিত: ${referralCount}\n` +
-                             `💵 মোট আয়: ${totalEarnings.toFixed(2)} টাকা`;
+                             `💵 মোট আয়: ${totalEarnings.toFixed(1)} টাকা`;
             
             // Send to admin via Telegram
             sendWithdrawRequestToAdmin(message);
@@ -1157,3 +1157,14 @@
 </body>
 </html>
 
+
+
+// Rewarded interstitial
+
+show_10081907().then(() => {
+    // You need to add your user reward function here, which will be executed after the user watches the ad.
+    // For more details, please refer to the detailed instructions.
+    alert('You have seen an ad!');
+})
+
+        
